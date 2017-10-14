@@ -1,6 +1,8 @@
-For every city or area a GTFS is exported a particular configuration file in `json` format needs to be created.
+For every city or area a GTFS is exported a particular configuration file in `json` format needs to be created. When running osm2gtfs the configuration file should be defined with an argument. For example
 
-### Sections of the configuration file
+`python osm2gtfs -c "RELATIVE/PATH/TO/THE/CONFIGURATION_FILE.json"`
+
+This file contains the following sections:
 
 * **query**: Specify the area and the tags to query OpenStreetMap data.
 * **stops**: Settings on features regarding stops without a name.
