@@ -18,10 +18,10 @@ Specify the area and the tags to query OpenStreetMap data.
 ```
     "query": {
         "bbox": {
-          "n": "12.186727", # Decimal latitude of the north end of the bounding box
-          "s": "12.038356", # Decimal latitude of the south end of the bounding box
-          "e": "-86.120453", # Decimal longitude of the east end of the bounding box
-          "w": "-86.254006" # Decimal longitude of the west end of the bounding box
+          "n": "", # Decimal latitude of the north end of the bounding box
+          "s": "", # Decimal latitude of the south end of the bounding box
+          "e": "", # Decimal longitude of the east end of the bounding box
+          "w": "" # Decimal longitude of the west end of the bounding box
         },
         "tags": { # Example tag to select route relations from OSM. Please modify accordingly
           "route": "bus", 
