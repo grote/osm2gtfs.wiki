@@ -23,7 +23,7 @@ Specify the area and the tags to query OpenStreetMap data.
           "e": "", # Decimal longitude of the east end of the bounding box
           "w": "" # Decimal longitude of the west end of the bounding box
         },
-        "tags": { # Example tag to select route relations from OSM. Please modify accordingly
+        "tags": { # Example tag to select route relations from OSM
           "route": "bus", 
           "public_transport:version": "2"
         }
