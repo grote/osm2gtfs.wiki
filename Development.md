@@ -20,7 +20,7 @@ Usually it is not necessary to dive deeper into the core. However this documenta
 * **configuration.py**: Reads the configuration file, validates some information, creates a configuration object which is getting passed along the other parts of the program.
 * **creator_factory.py**: Contains the logic for the extension of creators as described on how to make osm2gtfs work for your city.
 * **debug.py**: Contains functions for different levels of debug messages, warnings and errors and how these can be exposed.
-* **osm_connector.py**: Contains the functionality to query OpenStreetMap using it's Overpass API and store convert the data to objects of the classes `Line`, `Itinerary` and `Stop`.
+* **osm_connector.py**: Contains the functionality to query OpenStreetMap using it's Overpass API and store convert the data to objects of the classes `Line`, `Itinerary`, `Stop` and `StopArea`.
 * **routes.py**: Contains the definition of the classes `Line` and `Itinerary`.
-* **stops.py**: Contains the definition of the class `Stop`.
+* **stops.py**: Contains the definition of the class `Stop` and `StopArea`.
 
