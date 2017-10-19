@@ -39,7 +39,7 @@ The name of the network. Should be equal to the information in OpenStreetMap and
 
 #### operator
 
-The name of the company or institution operating the public transport.
+The name of the company or institution operating the public transport. Should be equal to the information in OpenStreetMap and the configuration.
 
 ```json
 "operator": "Alcaldía Estelí"
@@ -74,7 +74,7 @@ An array of strings with `ref`s of lines to be excluded from the GTFS generation
 ]
 ```
 
-#### lines
+### lines
 
 An array of objects with information about trips of lines. A trip contains information about the starting and the ending station, the service period and its exceptions, the array of stations and the times of the public transport instance at the line's stops.
 
