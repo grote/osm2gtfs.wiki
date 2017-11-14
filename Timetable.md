@@ -63,7 +63,7 @@ An array of objects with information about trips of lines. A trip contains infor
             "exceptions": [
                 "2017-12-25"
             ],
-            "service": [
+            "services": [
                 "Mo-So"
             ],
             "stations": [
