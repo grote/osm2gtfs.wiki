@@ -29,30 +29,6 @@ The date (ISO 8601) when the information end to be valid.
 "end_date": "2017-11-18"
 ```
 
-#### network
-
-The name of the network. Should be equal to the information in OpenStreetMap and the configuration.
-
-```json
-"network": "NI-Estelí"
-```
-
-#### operator
-
-The name of the company or institution operating the public transport. Should be equal to the information in OpenStreetMap and the configuration.
-
-```json
-"operator": "Alcaldía Estelí"
-```
-
-#### source
-
-The source of the information provided in this file. Should be a link but can also be a comment.
-
-```json
-"source": "knowledge"
-```
-
 #### updated
 
 The date (ISO 8601) when the information in this file were updated the last time.
