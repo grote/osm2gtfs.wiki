@@ -11,11 +11,11 @@ One way to publish the timetable is creating a GitHub repository like the one fo
 
 ### General information
 
-Before starting with the actual timetable information, the file needs to define some general information about itself.
+Before starting with the actual timetable information, the file needs to define some meta information about itself.
 
 #### start_date
 
-The date (ISO 8601) when the information start to be valid.
+The date (ISO 8601) when the information start to be valid. _(recommended)_
 
 ```json
 "start_date": "2017-10-18"
@@ -23,7 +23,7 @@ The date (ISO 8601) when the information start to be valid.
 
 #### end_date
 
-The date (ISO 8601) when the information end to be valid.
+The date (ISO 8601) when the information end to be valid. _(recommended)_
 
 ```json
 "end_date": "2017-11-18"
@@ -31,7 +31,7 @@ The date (ISO 8601) when the information end to be valid.
 
 #### updated
 
-The date (ISO 8601) when the information in this file were updated the last time.
+The date (ISO 8601) when the information in this file were updated the last time. _(recommended)_
 
 ```json
 "updated": "2017-10-18"
@@ -39,58 +39,88 @@ The date (ISO 8601) when the information in this file were updated the last time
 
 #### excluded_lines
 
-An array of strings with `ref`s of lines to be excluded from the GTFS generation.
+An array of strings with `ref`s of lines to be excluded from the GTFS generation. Only works without the use of `included_lines`. _(not required)_
 
 ```json
 "excluded_lines": [
     "1",
+    "4"
+]
+```
+
+#### included_lines
+
+An array of strings with the `ref`s of all lines to be included in the GTFS generation. When set, `excluded_lines` will be ignored. _(not required)_
+
+```json
+"included_lines": [
     "2",
-    "4",
     "5"
 ]
 ```
 
-### lines
 
-An array of objects with information about trips of lines. A trip contains information about the starting and the ending station, the service period and its exceptions, the array of stations and the times of the public transport instance at the line's stops.
+### Timetable information
 
+The heart of the file. `lines` is a object with the line's `ref` as the key and an array of trips as the value.
+Each trip is an object with the following information:
+
+#### from
+The first stop of the trip. Has to be equal to the `from` tag in OSM. _(required)_
 ```json
-"lines": {
-    "3": [
-        {
-            "from": "Hospital",
-            "to": "Sandino",
-            "exceptions": [
-                "2017-12-25"
-            ],
-            "services": [
-                "Mo-So"
-            ],
-            "stations": [
-                "Hospital",
-                "Mercado",
-                "Sandino"
-            ],
-            "times": [
-                [
-                    "07:00",
-                    "07:14",
-                    "08:00"
-                ],
-                [
-                    "07:20",
-                    "07:34",
-                    "08:20"
-                ]
-            ]
-        },
-        {
-            ...
-        }
+"from": "Hospital",
+```
+
+#### to
+The last stop of the trip. Has to be equal to the `to` tag in OSM. _(required)_
+```json
+"to": "Sandino",
+```
+
+#### services
+The service period of the trip. Can be a weekday (two letters abbreviation of it's English name), a range of weekdays, a specific date (ISO 8601) or a range of specific dates (ISO 8601). _(required)_
+```json
+"services": [
+    "Mo",
+    "We-Su",
+    "2017-11-18",
+    "2017-12-01-2017-12-31"
+]
+```
+
+#### exceptions
+Exceptions from the service period of the trip. Can be a weekday (two letters abbreviation of it's English name), a range of weekdays, a specific date (ISO 8601) or a range of specific dates (ISO 8601). _(not required)_
+```json
+"exceptions": [
+    "Th",
+    "Fr-Sa",
+    "2017-11-24",
+    "2017-12-25-2017-12-26"
+]
+```
+
+#### stations
+An array of all stops of the trip. Should be a subset of the `stop_position`s present in OSM. _(required)_
+```json
+"stations": [
+    "Hospital",
+    "Mercado",
+    "Sandino"
+]
+```
+
+#### times
+An array of arrays containing the departure times of every public transport instance at the trip's stops. The length of each array has to be equal to the length of the `stations` array. _(required)_
+```json
+"times": [
+    [
+        "07:00",
+        "07:14",
+        "08:00"
     ],
-    "6": [
-        {
-            ...
-        }
-    ]
-}
+    [
+        "08:00",
+        "08:14",
+        "09:00"
+    ],
+```
