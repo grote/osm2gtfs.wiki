@@ -70,19 +70,19 @@ Each trip is an object with the following information:
 #### from
 The first stop of the trip. Has to be equal to the `from` tag in OSM. _(required)_
 ```json
-"from": "Hospital",
+"from": "Hospital"
 ```
 
 #### to
 The last stop of the trip. Has to be equal to the `to` tag in OSM. _(required)_
 ```json
-"to": "Sandino",
+"to": "Sandino"
 ```
 
 #### via
 An intermediate stop of the trip. Has to be equal to the `via` tag in OSM. _(required if present in OSM)_
 ```json
-"via": "Mercado",
+"via": "Mercado"
 ```
 
 #### services
