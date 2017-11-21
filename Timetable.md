@@ -79,6 +79,12 @@ The last stop of the trip. Has to be equal to the `to` tag in OSM. _(required)_
 "to": "Sandino",
 ```
 
+#### via
+An intermediate stop of the trip. Has to be equal to the `via` tag in OSM. _(required if present in OSM)_
+```json
+"via": "Mercado",
+```
+
 #### services
 The service period of the trip. Can be a weekday (two letters abbreviation of it's English name), a range of weekdays, a specific date (ISO 8601) or a range of specific dates (ISO 8601). _(required)_
 ```json
@@ -134,6 +140,7 @@ Here's a complete example of the `lines` field:
         {
             "from": "Hospital",
             "to": "Sandino",
+            "via": "Mercado",
             "exceptions": [
                 "Th",
                 "Fr-Sa",
