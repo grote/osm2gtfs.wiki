@@ -9,6 +9,8 @@ To complete the OpenStreetMap data with time information, cities or areas can cr
 
 One way to publish the timetable is creating a GitHub repository like the one for [Estelí, Nicaragua](https://github.com/mapanica/pt-data-esteli).
 
+In some cities or areas, the timetable is given by frequencies (see an example for [Estelí, Nicaragua](https://github.com/mapanica/pt-data-esteli/issues/1)). There's a simple script that generates the necessary `timetable.json` for these cases available [here](https://github.com/mapanica/easy-timetable-generator).
+
 ### General information
 
 Before starting with the actual timetable information, the file needs to define some meta information about itself.
@@ -100,7 +102,7 @@ Exceptions from the service period of the trip. Can be a weekday (two letters ab
 ```
 
 #### stations
-An array of all stops of the trip. Should be a subset of the `stop_position`s present in OSM. _(required)_
+An array of all stops of the trip. Should be a subset of the `stop_position`s present in OSM. The first one has to be equal to the `from` and the last one equal to the `to` field. _(required)_
 ```json
 "stations": [
     "Hospital",
@@ -122,5 +124,54 @@ An array of arrays containing the departure times of every public transport inst
         "08:00",
         "08:14",
         "09:00"
+    ]
+```
+
+Here's a complete example of the `lines` field:
+```json
+"lines": {
+    "3": [
+        {
+            "from": "Hospital",
+            "to": "Sandino",
+            "exceptions": [
+                "Th",
+                "Fr-Sa",
+                "2017-11-24",
+                "2017-12-25-2017-12-26"
+            ],
+            "services": [
+                "Mo",
+                "We-Su",
+                "2017-11-18",
+                "2017-12-01-2017-12-31"
+            ],
+            "stations": [
+                "Hospital",
+                "Mercado",
+                "Sandino"
+            ],
+            "times": [
+                [
+                    "07:00",
+                    "07:14",
+                    "08:00"
+                ],
+                [
+                    "08:00",
+                    "08:14",
+                    "09:00"
+                ]
+            ]
+        },
+        {
+            ...
+        }
     ],
+    "6": [
+        {
+            ...
+        }
+    ]
+}
 ```
