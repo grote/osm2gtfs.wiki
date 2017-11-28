@@ -17,7 +17,7 @@ Before starting with the actual timetable information, the file needs to define 
 
 #### start_date
 
-The date (ISO 8601) when the information start to be valid. _(recommended)_
+The date (ISO 8601) when the information starts to be valid. Should be preferred over `start_date` specified in the [[Configuration]]  _(recommended)_
 
 ```json
 "start_date": "2017-10-18"
@@ -25,7 +25,7 @@ The date (ISO 8601) when the information start to be valid. _(recommended)_
 
 #### end_date
 
-The date (ISO 8601) when the information end to be valid. _(recommended)_
+The date (ISO 8601) when the information ends to be valid. Should be preferred over `end_date` specified in the [[configuration]] _(recommended)_
 
 ```json
 "end_date": "2017-11-18"
@@ -33,10 +33,19 @@ The date (ISO 8601) when the information end to be valid. _(recommended)_
 
 #### updated
 
-The date (ISO 8601) when the information in this file were updated the last time. _(recommended)_
+The date (ISO 8601) when the information in this file was updated the last time. Should be preferred over `updated` specified in the [[configuration]] _(recommended)_
 
 ```json
 "updated": "2017-10-18"
+```
+
+#### version
+
+The version of the timetable information. Should be preferred over `version` specified in the [[configuration]] _(recommended)_
+
+
+```json
+"version": "1"
 ```
 
 #### excluded_lines
