@@ -1,13 +1,13 @@
 Like the [configuration](https://github.com/grote/osm2gtfs/wiki/Configuration), every city or area need to have a way to define the times of the public transport. While in the past every city needed to come up with its own solution coded in Python, we are currently working in [#73](https://github.com/grote/osm2gtfs/pull/73) to standardize a way making it possible to use _osm2gtfs_ without having to code anything.
 
-## Timetable
+## Schedule
 
-To complete the OpenStreetMap data with time information, cities or areas can create a `timetable.json` which contains all information about trips of their public transport. It is possible to just put the `timetable.json` in the `data` directory of _osm2gtfs_, but for various reasons it is better to publish the file somewhere publicly and define its link in the configuration:
+To complete the OpenStreetMap data with time information, cities or areas can create a `schedule.json` which contains all information about trips of their public transport. It is possible to just put the `schedule.json` in the `data` directory of _osm2gtfs_, but for various reasons it is better to publish the file somewhere publicly and define its link in the configuration:
 ```json
-"timetable": "https://..." # Link to raw version of timetable.json
+"schedule": "https://..." # Link to raw version of schedule.json
 ```
 
-One way to publish the timetable is creating a GitHub repository like the one for [Estelí, Nicaragua](https://github.com/mapanica/pt-data-esteli).
+One way to publish the schedule is creating a GitHub repository like the one for [Estelí, Nicaragua](https://github.com/mapanica/pt-data-esteli).
 
 In some cities or areas, the timetable is given by frequencies (see an example for [Estelí, Nicaragua](https://github.com/mapanica/pt-data-esteli/issues/1)). There's a simple script that generates the necessary `timetable.json` for these cases available [here](https://github.com/mapanica/easy-timetable-generator).
 
