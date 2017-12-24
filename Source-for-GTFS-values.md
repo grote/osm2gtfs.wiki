@@ -34,6 +34,8 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 ## Meta information
 
+This information is not pulled from OpenStreetMap and the primary source is the configuration file.
+
 | GTFS | Config file  | Standard osm2gtfs  | Override  |
 |------|---------------|--------------------|-----------|
 | agency_id | `agency`:`agency_id`  | - | agency_creator: `add_agency_to_feed` |
