@@ -6,14 +6,14 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 | GTFS | OpenStreetMap  | Standard osm2gtfs  | Override  |
 |------|---------------|--------------------|-----------|
-| **stop_id** | `ref:gtfs`, `ref` | {`node`\|`way`\|`relation`}`/`{`osm_id`} | stops_creator: `_define_stop_id` |
+| **stop_id** | [`ref:gtfs`, `ref`](http://wiki.openstreetmap.org/wiki/Key:ref) | {`node`\|`way`\|`relation`}`/`{`osm_id`} | stops_creator: `_define_stop_id` |
 | stop_code | - | - | stops_creator: `add_stops_to_feed` |
-| **stop_name** | `name`  | config-file: `name_without` | stops_creator: `_define_stop_name` |
+| **stop_name** | [`name`](https://wiki.openstreetmap.org/wiki/Key:name)  | config-file: `name_without` | stops_creator: `_define_stop_name` |
 | stop_desc | - | - | stops_creator: `add_stops_to_feed` |
 | stop_url | - | - | stops_creator: `add_stops_to_feed` |
 | zone_id | - | - | stops_creator: `add_stops_to_feed` |
-| location_type | Type of stop; `stop` or `stop_area` | - | stops_creator: `add_stops_to_feed` |
-| parent_station | Parent `stop_area` relation | - | stops_creator: `add_stops_to_feed` |
+| location_type | `public-transport`= [`platform`](https://wiki.openstreetmap.org/wiki/Tag:public_transport%3Dplatform) or [`stop_area`](https://wiki.openstreetmap.org/wiki/Tag:public_transport%3Dstop_area) | - | stops_creator: `add_stops_to_feed` |
+| parent_station | Parent [`stop_area`](https://wiki.openstreetmap.org/wiki/Tag:public_transport%3Dplatform) relation | - | stops_creator: `add_stops_to_feed` |
 | stop_timezone | - | - | stops_creator: `add_stops_to_feed` |
 | wheelchair_boarding | - | - | stops_creator: `add_stops_to_feed` |
 
@@ -21,15 +21,15 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 | GTFS | OpenStreetMap  | Standard osm2gtfs  | Override  |
 |------|---------------|--------------------|-----------|
-| **route_id** | `ref:gtfs`, `ref` | `relation/`{`osm_id`} | routes_creator: `_define_routes_id` |
+| **route_id** | [`ref:gtfs`, `ref`](http://wiki.openstreetmap.org/wiki/Key:ref) | `relation/`{`osm_id`} | routes_creator: `_define_routes_id` |
 | agency_id | - | config file: `agency_id` | routes_creator: `add_routes_to_feed` |
-| **route_short_name** | `ref` | - | routes_creator: `_define_route_short_name` |
-| **route_long_name** | `name` | - | routes_creator: `_define_route_long_name` |
+| **route_short_name** | [`ref`](http://wiki.openstreetmap.org/wiki/Key:ref) | - | routes_creator: `_define_route_short_name` |
+| **route_long_name** | [`name`](https://wiki.openstreetmap.org/wiki/Key:name) | - | routes_creator: `_define_route_long_name` |
 | route_desc | - | - | routes_creator: `_define_route_description` |
-| **route_type** | `route_master`, `route` | Falls back to "Bus" | routes_creator: `_define_route_type`|
+| **route_type** | [`route_master`](https://wiki.openstreetmap.org/wiki/Key:route_master), [`route`](https://wiki.openstreetmap.org/wiki/Key:route) | Falls back to "Bus" | routes_creator: `_define_route_type`|
 | route_url | - | - | routes_creator: `_define_route_url` |
-| route_color | `colour` | - | routes_creator: `_define_route_color` |
-| route_text_color | `ref:colour_tx` | Auto generates a high contrast color to `route_color` | routes_creator: `_define_route_text_color` |
+| route_color | [`colour`](https://wiki.openstreetmap.org/wiki/Key:colour) | - | routes_creator: `_define_route_color` |
+| route_text_color | [`ref:colour_tx`](https://wiki.openstreetmap.org/wiki/Key:ref:colour) | Auto generates a high contrast color to `route_color` | routes_creator: `_define_route_text_color` |
 | route_sort_order | - | - | routes_creator: `add_routes_to_feed` |
 
 ## Meta information
