@@ -29,7 +29,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 | **route_type** | `route_master`, `route` | Falls back to "Bus" | routes_creator: `_define_route_type`|
 | route_url | - | - | routes_creator: `_define_route_url` |
 | route_color | `colour` | - | routes_creator: `_define_route_color` |
-| route_text_color | `ref:colour_tx` | - | routes_creator: `_define_route_text_color` |
+| route_text_color | `ref:colour_tx` | Auto generates a high contrast color to `route_color` | routes_creator: `_define_route_text_color` |
 | route_sort_order | - | - | routes_creator: `add_routes_to_feed` |
 
 ## Meta information
