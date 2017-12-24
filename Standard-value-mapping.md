@@ -4,7 +4,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 | GTFS | OpenStreetMap  | Standard osm2gtfs  | Override  |
 |------|---------------|--------------------|-----------|
-| **stop_id** | `ref:gtfs`, `ref` | {`node`\|`way`\|`relation`}/{`osm_id`} | stops_creator: `_define_stop_id` |
+| **stop_id** | `ref:gtfs`, `ref` | {`node`\|`way`\|`relation`}`/`{`osm_id`} | stops_creator: `_define_stop_id` |
 | stop_code | - | - | stops_creator: `add_stops_to_feed` |
 | **stop_name** | `name`  | config-file: `name_without` | stops_creator: `_define_stop_name` |
 | stop_desc | - | - | stops_creator: `add_stops_to_feed` |
