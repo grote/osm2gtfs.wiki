@@ -1,4 +1,4 @@
-***This wiki page doesn't reflect the status of the current `master`; but assumes PRs #99 and #114 have been accepted***
+***This wiki page doesn't reflect the status of the current `master`; but assumes PRs [#99](https://github.com/grote/osm2gtfs/pull/99) and [#114](https://github.com/grote/osm2gtfs/pull/114) have been accepted***
 
 All data can be manipulated in individual creators for each region or city. However this page is to show the standard value generation and where it maps to. The coordinates are omitted in this list, because they are passed through from OpenStreetMap.
 
