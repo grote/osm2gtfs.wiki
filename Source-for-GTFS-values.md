@@ -28,7 +28,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 | route_desc | - | - | routes_creator: `_define_route_description` |
 | **route_type** | [`route_master`](https://wiki.openstreetmap.org/wiki/Key:route_master), [`route`](https://wiki.openstreetmap.org/wiki/Key:route) | Falls back to "Bus" | routes_creator: `_define_route_type`|
 | route_url | - | - | routes_creator: `_define_route_url` |
-| route_color | [`colour`](https://wiki.openstreetmap.org/wiki/Key:colour) | - | routes_creator: `_define_route_color` |
+| route_color | [`colour`](https://wiki.openstreetmap.org/wiki/Key:colour) | Falls back to "#000000" | routes_creator: `_define_route_color` |
 | route_text_color | [`ref:colour_tx`](https://wiki.openstreetmap.org/wiki/Key:ref:colour) | Auto generates a high contrast color to `route_color` | routes_creator: `_define_route_text_color` |
 | route_sort_order | - | - | routes_creator: `add_routes_to_feed` |
 
