@@ -1,3 +1,5 @@
+***This wiki page reflects the status of accepted PRs #99 and #114***
+
 All data can be manipulated in individual creators for each region or city. However this page is to show the standard value generation and where it maps to. The coordinates are omitted in this list, because they are passed through from OpenStreetMap.
 
 ## Stops
@@ -26,8 +28,8 @@ All data can be manipulated in individual creators for each region or city. Howe
 | route_desc | - | - | routes_creator: `_define_route_description` |
 | **route_type** | `route_master`, `route` | Falls back to "Bus" | routes_creator: `_define_route_type`|
 | route_url | - | - | routes_creator: `_define_route_url` |
-| route_color | - | - | routes_creator: `_define_route_color` |
-| route_text_color | - | - | routes_creator: `_define_route_text_color` |
+| route_color | `colour` | - | routes_creator: `_define_route_color` |
+| route_text_color | `ref:colour_tx` | - | routes_creator: `_define_route_text_color` |
 | route_sort_order | - | - | routes_creator: `add_routes_to_feed` |
 
 ## Meta information
