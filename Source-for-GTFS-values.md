@@ -4,7 +4,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 ## Stops
 
-| GTFS | 1. choice: OpenStreetMap  | Alternative | Override  |
+| GTFS | 1. choice: OpenStreetMap  | Alternative: Standard osm2gtfs | Override  |
 |------|---------------|--------------------|-----------|
 | **stop_id** | [`ref:gtfs`, `ref`](http://wiki.openstreetmap.org/wiki/Key:ref) | {`node`\|`way`\|`relation`}`/`{`osm_id`} | stops_creator: `_define_stop_id` |
 | stop_code | - | - | stops_creator: `add_stops_to_feed` |
@@ -19,7 +19,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 ## Routes
 
-| GTFS | 1. choice: OpenStreetMap  | Alternative | Override  |
+| GTFS | 1. choice: OpenStreetMap  | Alternative: Standard osm2gtfs | Override  |
 |------|---------------|--------------------|-----------|
 | **route_id** | [`ref:gtfs`, `ref`](http://wiki.openstreetmap.org/wiki/Key:ref) | `relation/`{`osm_id`} | routes_creator: `_define_routes_id` |
 | agency_id | - | config file: `agency_id` | routes_creator: `add_routes_to_feed` |
@@ -36,7 +36,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 This information is not pulled from OpenStreetMap and the primary source is the configuration file.
 
-| GTFS | 1. choice: Config file  | Alternative  | Override  |
+| GTFS | 1. choice: Config file  | Alternative: Standard osm2gtfs  | Override  |
 |------|---------------|--------------------|-----------|
 | agency_id | `agency`:`agency_id`  | - | agency_creator: `add_agency_to_feed` |
 | **agency_name** | `agency`:`agency_name` | - | agency_creator: `add_agency_to_feed` |
