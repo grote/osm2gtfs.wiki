@@ -8,7 +8,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 |------|---------------|--------------------|-----------|
 | **stop_id** | [`ref:gtfs`, `ref`](http://wiki.openstreetmap.org/wiki/Key:ref) | {`node`\|`way`\|`relation`}`/`{`osm_id`} | stops_creator: `_define_stop_id` |
 | stop_code | - | - | stops_creator: `add_stops_to_feed` |
-| **stop_name** | [`name`](https://wiki.openstreetmap.org/wiki/Key:name)  | config-file: `name_without` | stops_creator: `_define_stop_name` |
+| **stop_name** | [`name`](https://wiki.openstreetmap.org/wiki/Key:name)  | config-file: `name_without`, and  optionally guessed the name from geo-query | stops_creator: `_define_stop_name` |
 | stop_desc | - | - | stops_creator: `add_stops_to_feed` |
 | stop_url | - | - | stops_creator: `add_stops_to_feed` |
 | zone_id | - | - | stops_creator: `add_stops_to_feed` |
