@@ -1,4 +1,4 @@
-***This wiki page reflects the status of accepted PRs #99 and #114***
+***This wiki page doesn't reflect the status of the current `master`; but assumes PRs #99 and #114 have been accepted***
 
 All data can be manipulated in individual creators for each region or city. However this page is to show the standard value generation and where it maps to. The coordinates are omitted in this list, because they are passed through from OpenStreetMap.
 
