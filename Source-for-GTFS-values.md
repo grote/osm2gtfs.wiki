@@ -20,7 +20,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 | GTFS | OpenStreetMap  | Standard osm2gtfs  | Override  |
 |------|---------------|--------------------|-----------|
 | **route_id** | `ref:gtfs`, `ref` | `relation/`{`osm_id`} | routes_creator: `_define_routes_id` |
-| agency_id | - | - | routes_creator: `add_routes_to_feed` |
+| agency_id | - | config file: `agency_id` | routes_creator: `add_routes_to_feed` |
 | **route_short_name** | `ref` | - | routes_creator: `_define_route_short_name` |
 | **route_long_name** | `name` | - | routes_creator: `_define_route_long_name` |
 | route_desc | - | - | routes_creator: `_define_route_description` |
