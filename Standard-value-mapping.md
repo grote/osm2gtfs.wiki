@@ -1,12 +1,50 @@
-All data can be manipulated in individual creators for each region or city. However this page is to show the standard value generation and where it maps to.
+All data can be manipulated in individual creators for each region or city. However this page is to show the standard value generation and where it maps to. The coordinates are omitted in this list, because they are passed through from OpenStreetMap.
 
+## Stops
 
-| GTFS | Standard OSM  | Standard osm2gtfs  | Override  |   |
-|------|---------------|--------------------|-----------|---|
-| stop_id  |   |   |   |   |
-| stop_name  |   |   |   |   |
-| stop_url  |   |   |   |   |
+| GTFS | OpenStreetMap  | Standard osm2gtfs  | Override  |
+|------|---------------|--------------------|-----------|
+| **stop_id** | `ref:gtfs`, `ref` | {`node`\|`way`\|`relation`}/{`osm_id`} | stops_creator: `_define_stop_id` |
+| stop_code | - | - | stops_creator: `add_stops_to_feed` |
+| **stop_name** | `name`  | config-file: `name_without` | stops_creator: `_define_stop_name` |
+| stop_desc | - | - | stops_creator: `add_stops_to_feed` |
+| stop_url | - | - | stops_creator: `add_stops_to_feed` |
+| zone_id | - | - | stops_creator: `add_stops_to_feed` |
+| location_type | Type of stop; `stop` or `stop_area` | - | stops_creator: `add_stops_to_feed` |
+| parent_station | Parent `stop_area` relation | - | stops_creator: `add_stops_to_feed` |
+| stop_timezone | - | - | stops_creator: `add_stops_to_feed` |
+| wheelchair_boarding | - | - | stops_creator: `add_stops_to_feed` |
 
-agency_id
-agency_name
-agency_url
+## Routes
+
+| GTFS | OpenStreetMap  | Standard osm2gtfs  | Override  |
+|------|---------------|--------------------|-----------|
+| **route_id** | `ref:gtfs`, `ref` | `relation/`{`osm_id`} | routes_creator: `_define_routes_id` |
+| agency_id | - | - | routes_creator: `add_routes_to_feed` |
+| **route_short_name** | `ref` | - | routes_creator: `_define_route_short_name` |
+| **route_long_name** | `name` | - | routes_creator: `_define_route_long_name` |
+| route_desc | - | - | routes_creator: `_define_route_description` |
+| **route_type** | `route_master`, `route` | Falls back to "Bus" | routes_creator: `_define_route_type`|
+| route_url | - | - | routes_creator: `_define_route_url` |
+| route_color | - | - | routes_creator: `_define_route_color` |
+| route_text_color | - | - | routes_creator: `_define_route_text_color` |
+| route_sort_order | - | - | routes_creator: `add_routes_to_feed` |
+
+## Meta information
+
+| GTFS | Config file  | Standard osm2gtfs  | Override  |
+|------|---------------|--------------------|-----------|
+| agency_id | `agency`:`agency_id`  | - | agency_creator: `add_agency_to_feed` |
+| **agency_name** | `agency`:`agency_name` | - | agency_creator: `add_agency_to_feed` |
+| **agency_url** | `agency`: `agency_url` | - | agency_creator: `add_agency_to_feed` |
+| **agency_timezone** | `agency`:`agency_timezone` | - | agency_creator: `add_agency_to_feed` |
+| agency_lang | `agency`:`agency_lang` | - | agency_creator: `add_agency_to_feed` |
+| agency_phone | `agency`:`agency_phone` | - | agency_creator: `add_agency_to_feed` |
+| agency_fare_url | `agency`:`agency_fare_url` | - | agency_creator: `add_agency_to_feed` |
+| agency_email | `agency`:`agency_email` | - | agency_creator: `add_agency_to_feed` |
+| **feed_publisher_name** | `feed_info`:`publisher_name` | - | feed_info_creator: `add_feed_info_to_feed` |
+| **feed_publisher_url** | `feed_info`:`publisher_url` | - | feed_info_creator: `add_feed_info_to_feed` |
+| **feed_lang** | `feed_info`:`agency_id` | - | feed_info_creator: `add_feed_info_to_feed` |
+| feed_start_date | `feed_info`:`start_date` | Auto generates first day of current month | feed_info_creator: `add_feed_info_to_feed` |
+| feed_end_date | `feed_info`:`end_date` | Auto generates one year from start_date | feed_info_creator: `add_feed_info_to_feed` |
+| feed_version | `feed_info`:`version` | - | feed_info_creator: `add_feed_info_to_feed` |
