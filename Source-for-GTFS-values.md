@@ -1,10 +1,10 @@
-***This wiki page doesn't reflect the status of the current `master`; but assumes PRs [#99](https://github.com/grote/osm2gtfs/pull/99) and [#114](https://github.com/grote/osm2gtfs/pull/114) have been accepted***
+***This wiki page doesn't reflect the status of the current `master`; it assumes PRs [#99](https://github.com/grote/osm2gtfs/pull/99) and [#114](https://github.com/grote/osm2gtfs/pull/114) have been accepted***
 
 All data can be manipulated in individual creators for each region or city. However this page is to show the standard value generation and where it maps to. The coordinates are omitted in this list, because they are passed through from OpenStreetMap.
 
 ## Stops
 
-| GTFS | OpenStreetMap  | Standard osm2gtfs  | Override  |
+| GTFS | 1. choice: OpenStreetMap  | Alternative | Override  |
 |------|---------------|--------------------|-----------|
 | **stop_id** | [`ref:gtfs`, `ref`](http://wiki.openstreetmap.org/wiki/Key:ref) | {`node`\|`way`\|`relation`}`/`{`osm_id`} | stops_creator: `_define_stop_id` |
 | stop_code | - | - | stops_creator: `add_stops_to_feed` |
@@ -19,7 +19,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 ## Routes
 
-| GTFS | OpenStreetMap  | Standard osm2gtfs  | Override  |
+| GTFS | 1. choice: OpenStreetMap  | Alternative | Override  |
 |------|---------------|--------------------|-----------|
 | **route_id** | [`ref:gtfs`, `ref`](http://wiki.openstreetmap.org/wiki/Key:ref) | `relation/`{`osm_id`} | routes_creator: `_define_routes_id` |
 | agency_id | - | config file: `agency_id` | routes_creator: `add_routes_to_feed` |
@@ -36,7 +36,7 @@ All data can be manipulated in individual creators for each region or city. Howe
 
 This information is not pulled from OpenStreetMap and the primary source is the configuration file.
 
-| GTFS | Config file  | Standard osm2gtfs  | Override  |
+| GTFS | 1. choice: Config file  | Alternative  | Override  |
 |------|---------------|--------------------|-----------|
 | agency_id | `agency`:`agency_id`  | - | agency_creator: `add_agency_to_feed` |
 | **agency_name** | `agency`:`agency_name` | - | agency_creator: `add_agency_to_feed` |
