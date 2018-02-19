@@ -92,3 +92,4 @@ Please have a look at the existing configuration files:
 * [Brazil, Florianópolis, Fenix](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/fenix/fenix.json)
 * [Costa Rica, San José, Incofer](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/incofer/incofer.json)
 * [Ghana, Accra](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/accra/accra.json)
+* [Nicaragua, Managua](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/managua/managua.json)
