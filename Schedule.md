@@ -2,9 +2,9 @@ Like the [configuration](https://github.com/grote/osm2gtfs/wiki/Configuration), 
 
 ## Schedule
 
-To complete the OpenStreetMap data with time information, cities or areas can create a `schedule.json` which contains all information about trips of their public transport. It is possible to just put the `schedule.json` in the `data` directory of _osm2gtfs_, but for various reasons it is better to publish the file somewhere publicly and define its link in the configuration:
+To complete the OpenStreetMap data with time information, cities or areas can create a `schedule.json` which contains all information about trips of their public transport. It is possible to just put the `schedule.json` in the `data` directory of _osm2gtfs_, but for various reasons it is better to publish the file somewhere publicly and define its link in the [configuration](./Configuration#schedule_source):
 ```json
-"schedule": "https://..." # Link to raw version of schedule.json
+"schedule_source": "https://..." # Link to raw version of schedule.json
 ```
 
 One way to publish the schedule is creating a GitHub repository like the one for [Estelí, Nicaragua](https://github.com/mapanica/pt-data-esteli).
