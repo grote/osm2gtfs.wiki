@@ -4,12 +4,13 @@ For every city or area a GTFS is exported a particular configuration file in `js
 
 This file contains the following sections:
 
-* **query**: Specify the area and the tags to query OpenStreetMap data.
-* **stops**: Settings on features regarding stops without a name.
-* **agency**: Information about the transport agency.
-* **feed_info**: General information about the GTFS publisher or creator.
-* **output_file**: Where to store the generated GTFS file.
-* **selector**: A name used as an identifier of the folder containing special development
+* [**query**](#query): Specify the area and the tags to query OpenStreetMap data.
+* [**stops**](#stops): Settings on features regarding stops without a name.
+* [**agency**](#agency): Information about the transport agency.
+* [**feed_info**](#feed_info): General information about the GTFS publisher or creator.
+* [**output_file**](#output_file): Where to store the generated GTFS file.
+* [**schedule_source**](#schedule_source): Location to get the schedule information from
+* [**selector**](#selector): A name used as an identifier of the folder containing special development
 
 ### query
 
@@ -79,6 +80,14 @@ Where to store the generated GTFS file.
     "output_file": "data/COUNTRYCODE-NETWORKNAME.zip", # A relative path and file name where to store the generated GTFS archive
 ```
 
+### schedule_source
+
+Location to get the schedule information from. This can be either a local file or an URL. For the standard trip creator, it expects the file to follow the format specification under [Schedule](../Schedule).
+
+```
+    "schedule_source": "" # Link to raw version of schedule.json
+```
+
 ### selector
 
 A name used as an identifier of the folder containing special development
@@ -89,7 +98,8 @@ A name used as an identifier of the folder containing special development
 
 Please have a look at the existing configuration files:
 
-* [Brazil, Florianópolis, Fenix](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/fenix/fenix.json)
-* [Costa Rica, San José, Incofer](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/incofer/incofer.json)
-* [Ghana, Accra](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/accra/accra.json)
-* [Nicaragua, Managua](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/managua/managua.json)
+* [Brazil, Florianópolis, Fenix](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/br_florianopolis/config.json)
+* [Costa Rica, San José, Incofer](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/cr_gam/config.json)
+* [Ghana, Accra](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/gh_accra/config.json)
+* [Nicaragua, Managua](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/ni_managua/config.json)
+* [Nicaragua, Estelí](https://github.com/grote/osm2gtfs/blob/master/osm2gtfs/creators/ni_esteli/config.json)
