@@ -82,7 +82,7 @@ Where to store the generated GTFS file.
 
 ### schedule_source
 
-Location to get the schedule information from. This can be either a local file or an URL. For the standard trip creator, it expects the file to follow the format specification under [Schedule](../Schedule).
+Location to get the schedule information from. This can be either a local file or an URL. For the standard trip creator, it expects the file to follow the format specification under [Schedule](./Schedule).
 
 ```
     "schedule_source": "" # Link to raw version of schedule.json
